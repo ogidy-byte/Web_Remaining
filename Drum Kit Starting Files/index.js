@@ -7,7 +7,7 @@
 var numberOfDrumButtons = document.querySelectorAll("button .drum").length;
 
 for ( i = 0; i < numberOfDrumButtons; i++) {
-document.querySelector("button .drum")[].addEventListener("click", function() {
+document.querySelector("button .drum")[i].addEventListener("click", function() {
     alert("I got clicked");
 });
 
