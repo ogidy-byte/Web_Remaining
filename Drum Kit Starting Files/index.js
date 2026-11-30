@@ -1,8 +1,10 @@
-document.querySelector("button").addEventListener("click", handleClick);
 
-
-
-function handleClick() {
+document.querySelector("button .w").addEventListener("click", function handleClick() {
     alert("I got clicked");
 }
+);
+
+
+
+
 
