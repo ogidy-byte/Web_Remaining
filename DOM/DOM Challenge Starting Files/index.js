@@ -25,7 +25,9 @@ document.querySelector("h1").classList.remove("huge"); - To remove properties fr
 
 /*
 Text content - Helps you to view the text in the element or selected enetity.
-setAtrribute is used to set the attribute of the code ie anything betwee  the bracjets of the element.
+innerHTML - Helps to view and modify anything between the tags of the specific HTML element ie the >...</
+getAttribute helps pne to view which attributes are present in an element specified
+setAtrribute is used to set the attribute of the code ie anything between the brackets of the element.
 setAttribute("what attribute to change", what to change to"
 )
 */
